@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ai.manasadigital.com/sitemap.xml
